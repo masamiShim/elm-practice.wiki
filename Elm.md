@@ -1,5 +1,5 @@
 ## Elm入門
-Windows10Pro 64bit
+Windows10Pro 64bit  
 WebStorm
 
 ### まずは「Hello Elm」まで
@@ -45,12 +45,13 @@ fuga = {name: "fuga", age: "25"}
 ```
 #### DOM生成
 -- 2引数を取得して連結させた文字列を持つtextを生成する
-get_text x s = text(x++s)
+get_text x s = text(x++s)  
 
-
+```
 name_age x = 
   div [] [
      h1[] [get_text x.name ":"]
      h2[] [get_text x.age "歳"]
      hr[] []
   ]
+```
