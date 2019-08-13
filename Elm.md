@@ -10,7 +10,7 @@ WebStorm
 作業ディレクトリで`elm init`
 
 * 開発用Webサーバー立ち上げ  
-`elm creator` でサーバ立ち上がりを確認
+`elm reactor` でサーバ立ち上がりを確認
 
 * WebStorm設定  
 以下やればエラー消える。
